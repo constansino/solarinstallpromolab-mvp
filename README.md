@@ -1,21 +1,23 @@
-# SolarInstallPromoLab MVP
+# Solar Proposal Console
 
-SolarInstallPromoLab is a Cloudflare Worker for local solar installers, roofing + solar contractors, battery backup providers, and residential energy-upgrade sales teams.
+`solarinstallpromolab-mvp` has been reworked from a generic promo generator into a more practical solar sales console.
 
-It generates:
+It now produces:
 
-- 3 local lead-gen promo angles
-- 3 vertical ad concepts
-- 3 short-form video prompts with storyboards
-- launch moves and pricing ideas
-
-Models used through the provided gateway:
-
-- `gpt-5.1-codex`
-- `grok-imagine-1.0`
-- `grok-imagine-1.0-edit`
+- homeowner-fit and bill-pressure framing
+- estimated system narrative and battery upsell logic
+- setter / closer / SMS / email follow-up assets
+- proposal option stack for core solar, solar + battery, and roof + solar
+- 3 campaign angles with video hooks and storyboards
+- a hero media concept via the `wuju.de5.net` image gateway
 
 ## Endpoints
 
-- `GET /`
-- `POST /api/promo-pack`
+- `GET /` solar console UI
+- `POST /api/console` full solar workspace JSON
+- `POST /api/promo-pack` compatibility response for the old shape
+
+## Models / gateway
+
+- `grok-imagine-1.0`
+- `grok-imagine-1.0-edit`
